@@ -2,8 +2,8 @@
 export const produtos = [
     // iPhones
     { id: 1, nome: "iPhone Duo", categoria: "iphone", preco: 4999.90, imagem: "img/iphone-duo.jpg" },
-    { id: 2, nome: "iPhone 17 Pro Max", categoria: "iphone", preco: 6599.90, imagem: "img/iphone-17-pro-max.jpg" },
-    { id: 3, nome: "iPhone 16 Pro Max", categoria: "iphone", preco: 9999.90, imagem: "img/iphone-16-pro-max.jpg" },
+    { id: 2, nome: "iPhone 16 Pro Max", categoria: "iphone", preco: 6599.90, imagem: "img/iphone-16-pro-max.jpg" },
+    { id: 3, nome: "iPhone 17 Pro Max", categoria: "iphone", preco: 9999.90, imagem: "img/iphone-17-pro-max.jpg" },
     { id: 4, nome: "iPhone 18 Pro Max", categoria: "iphone", preco: 11499.90, imagem: "img/iphone-18-pro-max.jpg" },
 
     // iPads
