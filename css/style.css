@@ -1,39 +1,72 @@
-
-@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
-
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 9rem;
+* {
+  box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  font-family: var(--fonte);
-  font-size: 1rem;
-  line-height: 1.55;
-  color: var(--tinta);
-  background: var(--fundo);
-  -webkit-font-smoothing: antialiased;
+  font-family: Arial, sans-serif;
+  background: #f2f4f7;
 }
+
+img {
+  max-width: 100%;
+}
+
 
 header {
   position: sticky;
   top: 0;
-  z-index: 10;
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  align-items: center;
-  column-gap: 2rem;
-  row-gap: 0.25rem;
-  padding: 0.75rem var(--espaco) 0;
-  background: var(--papel);
-  border-bottom: 1px solid var(--linha);
+  background: #fff;
+  padding: 1rem;
 }
 
-header h1 {
-  margin: 0;
-  font-size: 1.75rem;
-  font-weight: 800;
-  letter-spacing: -0.04em;
-  color: var(--destaque);
+nav ul {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+section {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1rem;
+}
+
+section h2 {
+  grid-column: 1 / -1;
+}
+
+.produto {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+}
+
+.produto img {
+  width: 100%;
+  height: auto;
+}
+
+.produto a {
+  display: block;
+  padding: .75rem;
+  text-align: center;
+  background: #2f3fd9;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+footer {
+  padding: 1.5rem;
+  text-align: center;
+  background: #15181e;
+  color: #fff;
 }
