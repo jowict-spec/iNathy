@@ -1,1 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Confira o catálogo de produtos da iNathy.">
+    <title>Produtos | iNathy</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <a class="logo" href="index.html">iNathy<span>.</span></a>
+        <nav class="navegacao" aria-label="Navegação principal">
+            <a href="index.html">Início</a>
+            <a class="link-ativo" href="produtos.html">Produtos</a>
+        </nav>
+        <div class="acoes-cabecalho">
+            <a class="link-entrar" href="login.html">Entrar</a>
+            <a class="atalho-carrinho" href="carrinho.html">Carrinho <span id="contador-carrinho" class="contador-carrinho">0</span></a>
+        </div>
+    </header>
 
+    <main class="pagina">
+        <section class="titulo-pagina">
+            <span class="sobretitulo">CATÁLOGO iNATHY</span>
+            <h1>Encontre seu próximo Apple.</h1>
+            <p>Pesquise pelo nome ou escolha uma categoria para filtrar os produtos.</p>
+        </section>
+
+        <section class="ferramentas-catalogo" aria-label="Pesquisa e filtros de produtos">
+            <div class="campo-busca">
+                <label for="busca-produtos">Buscar produto</label>
+                <input type="search" id="busca-produtos" placeholder="Ex.: iPhone, iPad, AirPods..." autocomplete="off">
+            </div>
+            <div class="campo-filtro">
+                <label for="filtro-categoria">Categoria</label>
+                <select id="filtro-categoria">
+                    <option value="todos">Todas as categorias</option>
+                    <option value="iphone">iPhone</option>
+                    <option value="ipad">iPad</option>
+                    <option value="acessorios">Acessórios</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="secao-catalogo" aria-live="polite">
+            <div class="linha-resultados">
+                <h2>Todos os produtos</h2>
+                <span>Seleção demonstrativa</span>
+            </div>
+            <div id="lista-produtos" class="grade-produtos">
+                <p class="estado-vazio">Os produtos serão carregados aqui.</p>
+            </div>
+            <p id="mensagem-produtos" class="mensagem" role="status" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <a class="logo logo-rodape" href="index.html">iNathy<span>.</span></a>
+        <p>Projeto acadêmico de e-commerce independente.</p>
+        <p>© <span id="ano-atual">2026</span> iNathy.</p>
+    </footer>
+    <script type="module" src="js/dados.js"></script>
+    <script type="module" src="js/utils.js"></script>
+    <script type="module" src="js/produtos.js"></script>
+</body>
+</html>

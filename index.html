@@ -1,152 +1,92 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<title>iNathy</title>
-<link rel="stylesheet" href="estilos.css">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="iNathy — loja especializada em produtos Apple.">
+    <title>iNathy | Tecnologia que combina com você</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <header class="cabecalho">
+        <a class="logo" href="index.html" aria-label="iNathy - página inicial">iNathy<span>.</span></a>
+        <nav class="navegacao" aria-label="Navegação principal">
+            <a class="link-ativo" href="index.html">Início</a>
+            <a href="produtos.html">Produtos</a>
+            <a href="#sobre">Sobre a iNathy</a>
+        </nav>
+        <div class="acoes-cabecalho">
+            <a class="link-entrar" href="login.html">Entrar</a>
+            <a class="atalho-carrinho" href="carrinho.html">Carrinho <span id="contador-carrinho" class="contador-carrinho">0</span></a>
+        </div>
+    </header>
 
-<header>
-<h1>iNathy</h1>
+    <main>
+        <section class="hero">
+            <div class="hero-conteudo">
+                <span class="sobretitulo">TECNOLOGIA E EXPERIÊNCIA</span>
+                <h1>O próximo capítulo da sua experiência Apple.</h1>
+                <p>Descubra produtos que unem design, desempenho e praticidade para acompanhar você todos os dias.</p>
+                <a class="botao botao-escuro" href="produtos.html">Explorar produtos</a>
+            </div>
+            <div class="hero-visual" aria-label="Destaque de produtos Apple">
+                <div class="hero-orbita orbita-um"></div>
+                <div class="hero-orbita orbita-dois"></div>
+                <div class="hero-produto">
+                    <span class="hero-simbolo"></span>
+                    <span>TECNOLOGIA PARA IR MAIS LONGE</span>
+                </div>
+            </div>
+        </section>
 
-<form action="/busca" method="get">
-<div>
-<label for="busca">Buscar:</label>
-<input type="search" id="busca" name="q" placeholder="Buscar produtos, marcas e mais..." />
-<button type="submit">Buscar</button>
-</div>
-</form>
+        <section class="secao secao-categorias">
+            <div class="cabecalho-secao">
+                <div>
+                    <span class="sobretitulo">ENCONTRE O QUE PROCURA</span>
+                    <h2>Explore por categoria</h2>
+                </div>
+                <a class="link-seta" href="produtos.html">Ver catálogo <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="grade-categorias">
+                <a class="categoria-card categoria-iphone" href="produtos.html?categoria=iphone">
+                    <span class="categoria-icone">iPhone</span>
+                    <span class="categoria-nome">iPhone</span>
+                    <span class="categoria-descricao">Fotografia, desempenho e conexão.</span>
+                </a>
+                <a class="categoria-card categoria-ipad" href="produtos.html?categoria=ipad">
+                    <span class="categoria-icone">iPad</span>
+                    <span class="categoria-nome">iPad</span>
+                    <span class="categoria-descricao">Criatividade e produtividade.</span>
+                </a>
+                <a class="categoria-card categoria-acessorios" href="produtos.html?categoria=acessorios">
+                    <span class="categoria-icone">AirPods</span>
+                    <span class="categoria-nome">Acessórios</span>
+                    <span class="categoria-descricao">Detalhes que completam sua experiência.</span>
+                </a>
+            </div>
+        </section>
 
-<nav>
-<ul>
-<li><a href="#iphone">iPhone</a></li>
-<li><a href="#airpods">Fone-AirPods</a></li>
-<li><a href="#ipads">iPads</a></li>
-<li><a href="#carregadores">Carregadores</a></li>
-<li><a href="carrinho.html">Carrinho (3)</a></li>
-<li><a href="login.html">Entrar</a></li>
-</ul>
-</nav>
-</header>
+        <section class="secao chamada-catalogo">
+            <div>
+                <span class="sobretitulo">SELEÇÃO iNATHY</span>
+                <h2>Seu próximo produto favorito está aqui.</h2>
+                <p>Confira o catálogo demonstrativo e encontre a opção ideal para você.</p>
+            </div>
+            <a class="botao botao-claro" href="produtos.html">Conhecer catálogo</a>
+        </section>
 
-<main>
+        <section class="secao sobre" id="sobre">
+            <span class="sobretitulo">SOBRE A LOJA</span>
+            <h2>Uma loja especializada em produtos Apple.</h2>
+            <p>A iNathy é um projeto acadêmico de e-commerce independente, desenvolvido para demonstrar navegação, pesquisa de produtos, carrinho e finalização simulada de pedidos. Não somos a loja oficial da Apple.</p>
+        </section>
+    </main>
 
-<section id="iphone">
-<h2>iPhone</h2>
-
-<article class="produto">
-<img src="imagens/iphone-duo.png" alt="iPhone Duo" width="200" height="200">
-<h3>iPhone Duo</h3>
-<p class="preco">R$ 0,00</p>
-<p class="parcelas">ou 12x de R$ 0,00</p>
-<a href="carrinho.html">Adicionar ao carrinho</a>
-</article>
-
-<article class="produto">
-<img src="imagens/iphone-18-pro-max.png" alt="iPhone 18 Pro Max" width="200" height="200">
-<h3>iPhone 18 Pro Max</h3>
-<p class="preco">R$ 0,00</p>
-<p class="parcelas">ou 12x de R$ 0,00</p>
-<a href="carrinho.html">Adicionar ao carrinho</a>
-</article>
-
-<article class="produto">
-<img src="imagens/iphone-17-pro-max.png" alt="iPhone 17 Pro Max" width="200" height="200">
-<h3>iPhone 17 Pro Max</h3>
-<p class="preco">R$ 0,00</p>
-<p class="parcelas">ou 12x de R$ 0,00</p>
-<a href="carrinho.html">Adicionar ao carrinho</a>
-</article>
-
-<article class="produto">
-<img src="imagens/iphone-16-pro-max.png" alt="iPhone 16 Pro Max" width="200" height="200">
-<h3>iPhone 16 Pro Max</h3>
-<p class="preco">R$ 0,00</p>
-<p class="parcelas">ou 12x de R$ 0,00</p>
-<a href="carrinho.html">Adicionar ao carrinho</a>
-</article>
-</section>
-
-<section id="airpods">
-<h2>Fone-AirPods</h2>
-  
-<article class="produto">
-<img src="imagens/airpods-pro-3.png" alt="AirPods Pro 3" width="200" height="200">
-<h3>AirPods Pro 3</h3>
-<p class="preco">R$ 0,00</p>
-<p class="parcelas">ou 12x de R$ 0,00</p>
-<a href="carrinho.html">Adicionar ao carrinho</a>
-</article>
-
-<article class="produto">
-<img src="imagens/airpods-5.png" alt="AirPods 5" width="200" height="200">
-<h3>AirPods 5</h3>
-<p class="preco">R$ 0,00</p>
-<p class="parcelas">ou 12x de R$ 0,00</p>
-<a href="carrinho.html">Adicionar ao carrinho</a>
-</article>
-
-<article class="produto">
-<img src="imagens/ipad-pro-m5.png" alt="iPad Pro (M5)" width="200" height="200">
-<h3>iPad Pro (M5)</h3>
-<p class="preco">R$ 0,00</p>
-<p class="parcelas">ou 12x de R$ 0,00</p>
-<a href="carrinho.html">Adicionar ao carrinho</a>
-</article>
-
-<article class="produto">
-<img src="imagens/ipad-air-m4.png" alt="iPad Air (M4)" width="200" height="200">
-<h3>iPad Air (M4)</h3>
-<p class="preco">R$ 0,00</p>
-<p class="parcelas">ou 12x de R$ 0,00</p>
-<a href="carrinho.html">Adicionar ao carrinho</a>
-</article>
-
-<article class="produto">
-<img src="imagens/ipad-mini-a20-pro.png" alt="iPad mini (A20 Pro)" width="200" height="200">
-<h3>iPad mini (A20 Pro)</h3>
-<p class="preco">R$ 0,00</p>
-<p class="parcelas">ou 12x de R$ 0,00</p>
-<a href="carrinho.html">Adicionar ao carrinho</a>
-</article>
-
-<article class="produto">
-<img src="imagens/ipad-a16.png" alt="iPad (A16)" width="200" height="200">
-<h3>iPad (A16)</h3>
-<p class="preco">R$ 0,00</p>
-<p class="parcelas">ou 12x de R$ 0,00</p>
-<a href="carrinho.html">Adicionar ao carrinho</a>
-</article>
-</section>
-
-<section id="carregadores">
-<h2>Carregadores</h2>
-
-<article class="produto">
-<img src="imagens/cabo para recarga USB-C-60w.png" alt="Anker Nano Charger 45W" width="200" height="200">
-<h3>cabo para recarga USB-C 60W</h3>
-<p class="preco">R$ 0,00</p>
-<p class="parcelas">ou 12x de R$ 0,00</p>
-<a href="carrinho.html">Adicionar ao carrinho</a>
-</article>
-
-<article class="produto">
-<img src="imagens/adaptador USB-C.png" alt="Anker Prime 67W GaN" width="200" height="200">
-<h3>adaptador USB-C GaN</h3>
-<p class="preco">R$ 0,00</p>
-<p class="parcelas">ou 12x de R$ 0,00</p>
-<a href="carrinho.html">Adicionar ao carrinho</a>
-</article>
-</section>
-
-</main>
-
-<footer>
-<p>© 2026 iNathy. Todos os direitos reservados.</p>
-</footer>
-
+    <footer class="rodape">
+        <a class="logo logo-rodape" href="index.html">iNathy<span>.</span></a>
+        <p>Projeto acadêmico de e-commerce independente. Apple é uma marca de seus respectivos proprietários.</p>
+        <p>© <span id="ano-atual">2026</span> iNathy. Todos os direitos reservados.</p>
+    </footer>
+    <script type="module" src="js/utils.js"></script>
 </body>
 </html>
-

@@ -1,1 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Finalização simulada do pedido iNathy.">
+    <title>Finalizar pedido | iNathy</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <a class="logo" href="index.html">iNathy<span>.</span></a>
+        <nav class="navegacao" aria-label="Navegação principal">
+            <a href="index.html">Início</a>
+            <a href="produtos.html">Produtos</a>
+        </nav>
+        <div class="acoes-cabecalho">
+            <a class="link-entrar" href="login.html">Entrar</a>
+            <a class="atalho-carrinho" href="carrinho.html">Carrinho <span id="contador-carrinho" class="contador-carrinho">0</span></a>
+        </div>
+    </header>
 
+    <main class="pagina">
+        <section class="titulo-pagina titulo-pagina-menor">
+            <span class="sobretitulo">ÚLTIMA ETAPA</span>
+            <h1>Finalizar pedido</h1>
+            <p>Preencha seus dados para concluir a simulação da compra.</p>
+        </section>
+
+        <div class="layout-checkout">
+            <section class="painel">
+                <h2>Dados para entrega</h2>
+                <form id="form-checkout" novalidate>
+                    <div class="grade-formulario">
+                        <div class="campo campo-largo">
+                            <label for="nome">Nome completo</label>
+                            <input type="text" id="nome" name="nome" autocomplete="name" required>
+                        </div>
+                        <div class="campo">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </div>
+                        <div class="campo">
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" id="telefone" name="telefone" autocomplete="tel" placeholder="(00) 00000-0000" required>
+                        </div>
+                        <div class="campo campo-largo">
+                            <label for="endereco">Endereço</label>
+                            <input type="text" id="endereco" name="endereco" autocomplete="street-address" required>
+                        </div>
+                        <div class="campo">
+                            <label for="cidade">Cidade</label>
+                            <input type="text" id="cidade" name="cidade" autocomplete="address-level2" required>
+                        </div>
+                        <div class="campo">
+                            <label for="cep">CEP</label>
+                            <input type="text" id="cep" name="cep" autocomplete="postal-code" placeholder="00000-000" required>
+                        </div>
+                    </div>
+
+                    <p class="aviso-simulacao">Esta é uma finalização acadêmica simulada. Não haverá cobrança, processamento de pagamento ou envio real.</p>
+                    <button class="botao botao-escuro botao-largo" type="submit">Confirmar pedido</button>
+                </form>
+                <p id="mensagem-erro" class="mensagem mensagem-erro" role="alert" aria-live="assertive"></p>
+                <div id="confirmacao-pedido" class="confirmacao-pedido" role="status" aria-live="polite"></div>
+            </section>
+
+            <aside class="painel resumo-pedido">
+                <h2>Resumo do pedido</h2>
+                <div id="resumo-pedido" class="resumo-itens">
+                    <p class="estado-vazio">Os itens do pedido aparecerão aqui.</p>
+                </div>
+                <p class="observacao-resumo">O valor final segue as regras de frete e desconto definidas para a demonstração.</p>
+                <a class="link-seta" href="carrinho.html">Voltar ao carrinho</a>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="rodape">
+        <a class="logo logo-rodape" href="index.html">iNathy<span>.</span></a>
+        <p>Projeto acadêmico de e-commerce independente.</p>
+        <p>© <span id="ano-atual">2026</span> iNathy.</p>
+    </footer>
+    <script type="module" src="js/dados.js"></script>
+    <script type="module" src="js/utils.js"></script>
+    <script type="module" src="js/checkout.js"></script>
+</body>
+</html>
