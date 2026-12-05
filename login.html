@@ -22,25 +22,27 @@
             <span class="sobretitulo">ÁREA DO CLIENTE</span>
             <h1>Bem-vindo de volta.</h1>
             <p class="texto-suave">Entre na sua conta para continuar.</p>
-            <form class="formulario-acesso" action="#" method="get">
+            <form id="form-login" class="formulario-acesso" method="post" novalidate>
                 <div class="campo">
                     <label for="email-login">E-mail</label>
                     <input type="email" id="email-login" name="email" placeholder="seuemail@exemplo.com" autocomplete="email" required>
                 </div>
                 <div class="campo">
                     <label for="senha-login">Senha</label>
-                    <input type="password" id="senha-login" name="senha" placeholder="Digite sua senha" autocomplete="current-password" required>
+                    <input type="password" id="senha-login" placeholder="Digite sua senha" autocomplete="current-password" required>
                 </div>
                 <button class="botao botao-escuro botao-largo" type="submit">Entrar</button>
             </form>
+            <p id="mensagem-acesso" class="mensagem" role="status" aria-live="polite"></p>
             <div class="divisor"><span>Ainda não tem cadastro?</span></div>
             <a class="botao botao-contorno botao-largo" href="cadastro.html">Criar minha conta</a>
-            <p class="nota-funcionalidade">Área visual demonstrativa. A autenticação não faz parte do escopo funcional definido no README.</p>
+            <p class="nota-funcionalidade">Demonstração local. Use apenas nome, e-mail e senha fictícios. A senha de teste fica salva no navegador sem criptografia.</p>
         </section>
     </main>
     <footer class="rodape">
         <a class="logo logo-rodape" href="index.html">iNathy<span>.</span></a>
         <p>© <span id="ano-atual">2026</span> iNathy.</p>
     </footer>
+    <script type="module" src="js/auth.js"></script>
 </body>
 </html>

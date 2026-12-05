@@ -30,7 +30,7 @@
         <div class="layout-checkout">
             <section class="painel">
                 <h2>Dados para entrega</h2>
-                <form id="form-checkout" novalidate>
+                <form id="form-checkout" method="post" novalidate>
                     <div class="grade-formulario">
                         <div class="campo campo-largo">
                             <label for="nome">Nome completo</label>
@@ -42,7 +42,7 @@
                         </div>
                         <div class="campo">
                             <label for="telefone">Telefone</label>
-                            <input type="tel" id="telefone" name="telefone" autocomplete="tel" placeholder="(00) 00000-0000" required>
+                            <input type="tel" id="telefone" name="telefone" autocomplete="tel" placeholder="(00) 00000-0000" pattern="[0-9\s\(\)\+\-]{10,18}" required>
                         </div>
                         <div class="campo campo-largo">
                             <label for="endereco">Endereço</label>
@@ -54,11 +54,11 @@
                         </div>
                         <div class="campo">
                             <label for="cep">CEP</label>
-                            <input type="text" id="cep" name="cep" autocomplete="postal-code" placeholder="00000-000" required>
+                            <input type="text" id="cep" name="cep" autocomplete="postal-code" placeholder="00000-000" pattern="[0-9]{5}-?[0-9]{3}" required>
                         </div>
                     </div>
 
-                    <p class="aviso-simulacao">Esta é uma finalização acadêmica simulada. Não haverá cobrança, processamento de pagamento ou envio real.</p>
+                    <p class="aviso-simulacao">Use dados fictícios. Esta é uma finalização acadêmica simulada. Não haverá cobrança, processamento de pagamento ou envio real.</p>
                     <button class="botao botao-escuro botao-largo" type="submit">Confirmar pedido</button>
                 </form>
                 <p id="mensagem-erro" class="mensagem mensagem-erro" role="alert" aria-live="assertive"></p>
@@ -81,8 +81,7 @@
         <p>Projeto acadêmico de e-commerce independente.</p>
         <p>© <span id="ano-atual">2026</span> iNathy.</p>
     </footer>
-    <script type="module" src="js/dados.js"></script>
-    <script type="module" src="js/utils.js"></script>
+    <script type="module" src="js/auth.js"></script>
     <script type="module" src="js/checkout.js"></script>
 </body>
 </html>

@@ -153,3 +153,18 @@ export function formatarPreco(valor) {
         currency: "BRL"
     });
 }
+
+// Atualizar contador
+export function atualizarContador() {
+    const contador = document.querySelector("#contador-carrinho");
+    const carrinho = lerCarrinho();
+    let quantidade = 0;
+
+    for (let i = 0; i < carrinho.length; i++) {
+        quantidade += carrinho[i].quantidade;
+    }
+
+    if (contador) {
+        contador.textContent = quantidade;
+    }
+}

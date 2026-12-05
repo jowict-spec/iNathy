@@ -1,4 +1,3 @@
-
 export const produtos = [
     // iPhones
     { id: 1, nome: "iPhone Duo", categoria: "iphone", preco: 4999.90, imagem: "img/iphone-duo.jpg" },
@@ -16,7 +15,6 @@ export const produtos = [
     // Acessórios
     { id: 9, nome: "AirPods 5", categoria: "acessorios", preco: 1199.90, imagem: "img/airpods-5.jpg" },
     { id: 10, nome: "AirPods Pro 3", categoria: "acessorios", preco: 2399.90, imagem: "img/airpods-pro-3.jpg" },
-    { id: 11, nome: "Anker Nano Charger 45W", categoria: "acessorios", preco: 999.90, imagem: "img/anker-nano-charger-45w.jpg" },
-    { id: 12, nome: "Anker Prime 67W GaN", categoria: "acessorios", preco: 399.90, imagem: "img/anker-prime-67w-gan.jpg" }
+    { id: 11, nome: "Anker Nano Charger 45W", categoria: "acessorios", preco: 999.90, imagem: "img/sem-imagem.svg" },
+    { id: 12, nome: "Anker Prime 67W GaN", categoria: "acessorios", preco: 399.90, imagem: "img/sem-imagem.svg" }
 ];
-

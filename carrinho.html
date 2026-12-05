@@ -33,6 +33,7 @@
                     <h2>Produtos selecionados</h2>
                     <a class="link-seta" href="produtos.html">Continuar comprando →</a>
                 </div>
+                <p id="mensagem-carrinho" class="mensagem mensagem-erro" role="alert"></p>
                 <div id="lista-carrinho" class="lista-carrinho" aria-live="polite">
                     <p class="estado-vazio">Seu carrinho está vazio. Explore o catálogo para adicionar produtos.</p>
                 </div>
@@ -45,7 +46,7 @@
                 <div class="linha-resumo"><span>Desconto</span><strong id="desconto">R$ 0,00</strong></div>
                 <div class="linha-resumo linha-total"><span>Total</span><strong id="total">R$ 0,00</strong></div>
                 <p class="observacao-resumo">Frete de R$ 29,90 para subtotal abaixo de R$ 2.000,00. Frete grátis a partir desse valor. Desconto de 5% a partir de R$ 5.000,00.</p>
-                <a class="botao botao-escuro botao-largo" href="checkout.html">Continuar para checkout</a>
+                <a class="botao botao-escuro botao-largo" id="ir-checkout" href="checkout.html">Continuar para checkout</a>
             </aside>
         </div>
     </main>
@@ -55,8 +56,7 @@
         <p>Projeto acadêmico de e-commerce independente.</p>
         <p>© <span id="ano-atual">2026</span> iNathy.</p>
     </footer>
-    <script type="module" src="js/dados.js"></script>
-    <script type="module" src="js/utils.js"></script>
+    <script type="module" src="js/auth.js"></script>
     <script type="module" src="js/carrinho.js"></script>
 </body>
 </html>
